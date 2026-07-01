@@ -28,44 +28,51 @@ The application is being developed as a cross-platform desktop application using
 
 ---
 
-## 🛠️ Tech Stack
-
-### Frontend
-
-* React
-* Vite
-* HTML5
-* CSS3
-* JavaScript
-
-### Desktop
-
-* Electron
-
-### AI & Computer Vision
-
-* MediaPipe Pose
-* TensorFlow.js (Planned)
-
-### Backend (Planned)
-
-* Node.js
-* Express.js
-
----
-
-## 📂 Project Structure
-
-```text
+🛠️ Tech Stack
+Desktop Application
+Electron
+Frontend
+React (Vite)
+Tailwind CSS
+shadcn/ui
+Framer Motion
+Lucide React
+Zustand
+Recharts
+Backend
+Python
+FastAPI
+SQLAlchemy
+JWT Authentication
+AI & Computer Vision
+OpenCV
+MediaPipe Pose
+MediaPipe Face Mesh
+NumPy
+Gemini API
+Database
+PostgreSQL
+SQLite (Development)
+Voice Assistant
+Microsoft Edge TTS
+Development Tools
+VS Code
+Git & GitHub
+Postman
+Swagger UI
+Deployment
+Vercel
+Railway
+Supabase PostgreSQL
+📂 Project Structure
 PostureFixAI/
 │
-├── frontend/          # React application
-├── electron/          # Electron desktop application
-├── .gitignore
+├── frontend/          # React + Electron UI
+├── backend/           # FastAPI services & AI logic
+├── database/          # Database scripts and migrations
+├── docs/              # Documentation
+├── electron/          # Electron desktop process
 └── README.md
-```
-
----
 
 ## 🚀 Getting Started
 
